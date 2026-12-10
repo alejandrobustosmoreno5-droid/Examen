@@ -7,7 +7,7 @@ importe = float(input("Importe de la compra: "))
 premium = input("¿Es premium? (S/N): ")
 
 #Aqui coge el importe de la compra y si es premium o no y dependiendo el resultado te pone para que tengas que pagar envio o no
-if importe <0 or (premium != "N" and premium != "S"):
+if importe <=0 or (premium != "N" and premium != "S"):
     envio =4.95
 
     if premium == "S" or importe >= 50:
